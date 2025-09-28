@@ -1,0 +1,25 @@
+/* Targeted fix for Elementor animation visibility issues */
+/* Remove the invisible class to show all content immediately */
+.elementor-invisible {
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* Ensure proper animation state - override any animation delays */
+.animated-fast,
+.animated-slow {
+    animation-delay: 0s !important;
+    animation-duration: 0s !important;
+}
+
+/* Ensure containers display properly without breaking original layout */
+.e-con-boxed,
+.e-con-full {
+    display: flex;
+}
+
+.e-con-inner {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
